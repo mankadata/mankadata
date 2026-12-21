@@ -5,7 +5,7 @@ data models and pipelines behind them. I'm growing towards **data and analytics
 engineering**, and I keep learning to stay up to date with the modern data stack.
 
 #### Toolbox
-SQL · Python · Power BI · DAX · Power Apps · Power Automate
+SQL · Python · Power BI · DAX · Power Apps · Power Automate · 
 dbt · PostgreSQL · Docker · Airflow · Git & CI
 
 
