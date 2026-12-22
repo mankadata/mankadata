@@ -6,7 +6,7 @@ engineering**, and I keep learning to stay up to date with the modern data stack
 
 #### Toolbox
 SQL · Python · Power BI · DAX · Power Apps · Power Automate · 
-dbt · PostgreSQL · Docker · Airflow · Git & CI
+dbt · PostgreSQL · Docker · Airflow 
 
 
 📫 [LinkedIn](https://www.linkedin.com/in/mmariann)
